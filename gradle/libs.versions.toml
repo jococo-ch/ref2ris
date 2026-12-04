@@ -8,7 +8,7 @@ clikt = { module = "com.github.ajalt.clikt:clikt", version = "5.2.1" }
 kotlin-logging = { module = "io.github.oshai:kotlin-logging-jvm", version = "8.0.7" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version = "1.11.0" }
 slf4j-simple = { module = "org.slf4j:slf4j-simple", version = "2.0.20" }
-mockk = { module = "io.mockk:mockk", version = "1.14.12" }
+mockk = { module = "io.mockk:mockk", version = "1.14.13" }
 kluent = { module = "org.amshove.kluent:kluent", version = "1.73" }
 kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5", version = "6.2.7" }
 
