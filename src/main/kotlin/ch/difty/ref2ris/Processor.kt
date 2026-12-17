@@ -27,6 +27,7 @@ internal suspend fun processAllLines(inputPath: Path, outputPath: Path): Process
 private fun resolveFiles(path: Path): Flow<Path> =
     if (path.toFile().isDirectory)
         path.toFile().listFiles()
+            .orEmpty()
             .filter { it.isFile }
             .map { it.toPath() }
             .asFlow()
